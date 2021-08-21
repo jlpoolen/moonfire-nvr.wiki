@@ -19,7 +19,7 @@ Or, while nvr is running, just following along:
 
      tail -f /tmp/nvr_run.log
 
-
+Gentoo users: buffer does not seem to be available; use "script".
 
 ## `tee`
 `tee` is a splitter which allows output to go to your screen *AND* be piped into a file.  Otuput to a file through tee will have its ANSI color codes stripped, so see `buffer` herein to preserve the ANSI codes.
@@ -50,3 +50,9 @@ Example: command [deprecated]:
 
 ## ansi2html
 This converts the ANSI codes in a file to color formatting in HTML.  Not installed in Raspberry Pi's system.
+
+https://pypi.org/project/ansi2html/
+
+Note: Gentoo users: pip install command has extra paramter (all by itself, no value following it) "--user" to limit installation to the user and not alter the system's Python:
+
+    pip install--user ansi2html
